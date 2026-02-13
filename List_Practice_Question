@@ -1,0 +1,84 @@
+#WAP to check whether the given list is palindrome or not.
+
+# list = [1, 2, 3, 2, 1]
+# if list == list[:: -1]:
+#     print("Palindrome")
+# else:
+#     print("Not Palindrome")
+
+
+
+
+    
+# list = [1, "abc", "abc", 1]
+# if list == list[:: -1]:
+#     print("Parindrome")
+# else:
+#     print("Not Panidrome")    
+    
+    
+    
+    
+# list = [1, 2, 3, 4, 5, 6, 7, 8, 9] 
+# if list == list[:: -1]:
+#     print("Palindrome")
+# else:
+#     print("Not Palindrome")       
+
+
+
+
+# student = ["Soyab", 90 , "Delhi"]
+# if student == student[:: -1]:
+#     print("palindrome")
+# else:
+#     print("Not Palindrome")    
+    
+    
+    
+# student = ["Soyab", 90 , "Delhi", "Delhi", 90, "Soyab"]
+# if student == student[:: -1]:
+#     print("palindrome")
+# else:
+#     print("Not Palindrome")       
+    
+    
+    
+    
+# WAP to ask the user to enter 5 movies and store them in a list and print the list.
+# movies = []
+# mov1 = input("Enter the name of the movie : ")
+# mov2 = input("Enter the name of the movie : ")
+# mov3 = input("Enter the name of the movie : ")
+# mov4 = input("Enter the name of the movie : ")
+# mov5 = input("Enter the name of the movie : ")
+# movies.append(mov1)
+# movies.append(mov2)
+# movies.append(mov3)
+# movies.append(mov4)
+# movies.append(mov5)
+# print(movies)    
+
+
+
+#WAP to count the number of students with the "A" grade in the following tuple.
+#["c", "D", "A", "B", "A", "C", "A"]
+# grades = ["c", "D", "A", "A", "B", "B", "A"]
+# count = 0
+# for grade in grades:
+#     if grade == "A":
+#         count += 1
+# print("Number of students with 'A' grade:", count)
+
+
+
+#WAP store the above value in  a list and sort them from "A" to "D".
+# grades = ["c", "D", "A", "A", "B", "B", "A"]
+# grades = ["c", "D", "A", "A", "B", "B", "A"]
+# grades.sort()
+# print(grades)
+
+
+grades = ["c", "D", "A", "A", "B", "B", "A"]
+sorted_grades = sorted(grades)  
+print(sorted_grades)
